@@ -1,0 +1,1442 @@
+[
+  {
+    "id": 1,
+    "name": "Bella Allen",
+    "email": "user1@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-08-09",
+    "orders": 3
+  },
+  {
+    "id": 2,
+    "name": "Iris Clark",
+    "email": "user2@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-08-24",
+    "orders": 11
+  },
+  {
+    "id": 3,
+    "name": "Julia Lewis",
+    "email": "user3@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2025-03-08",
+    "orders": 36
+  },
+  {
+    "id": 4,
+    "name": "Emma Lewis",
+    "email": "user4@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2023-11-06",
+    "orders": 10
+  },
+  {
+    "id": 5,
+    "name": "Xander Martinez",
+    "email": "user5@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2024-10-31",
+    "orders": 10
+  },
+  {
+    "id": 6,
+    "name": "Carol Moore",
+    "email": "user6@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-05-11",
+    "orders": 3
+  },
+  {
+    "id": 7,
+    "name": "Noah Rodriguez",
+    "email": "user7@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2025-09-06",
+    "orders": 43
+  },
+  {
+    "id": 8,
+    "name": "Julia Young",
+    "email": "user8@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-03-29",
+    "orders": 40
+  },
+  {
+    "id": 9,
+    "name": "Paul Young",
+    "email": "user9@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2025-12-04",
+    "orders": 12
+  },
+  {
+    "id": 10,
+    "name": "Bob Garcia",
+    "email": "user10@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2024-04-25",
+    "orders": 22
+  },
+  {
+    "id": 11,
+    "name": "Aryan Hall",
+    "email": "user11@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2024-07-03",
+    "orders": 16
+  },
+  {
+    "id": 12,
+    "name": "Grace Thomas",
+    "email": "user12@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2023-12-08",
+    "orders": 3
+  },
+  {
+    "id": 13,
+    "name": "Olivia Miller",
+    "email": "user13@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2024-02-03",
+    "orders": 30
+  },
+  {
+    "id": 14,
+    "name": "Olivia Davis",
+    "email": "user14@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2026-04-25",
+    "orders": 43
+  },
+  {
+    "id": 15,
+    "name": "Victor Wilson",
+    "email": "user15@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2023-12-16",
+    "orders": 5
+  },
+  {
+    "id": 16,
+    "name": "Rachel Anderson",
+    "email": "user16@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2024-08-01",
+    "orders": 33
+  },
+  {
+    "id": 17,
+    "name": "Ivan Taylor",
+    "email": "user17@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2023-10-01",
+    "orders": 2
+  },
+  {
+    "id": 18,
+    "name": "Quinn Garcia",
+    "email": "user18@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-10-02",
+    "orders": 17
+  },
+  {
+    "id": 19,
+    "name": "Mike Jackson",
+    "email": "user19@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-05-31",
+    "orders": 21
+  },
+  {
+    "id": 20,
+    "name": "George Brown",
+    "email": "user20@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-04-20",
+    "orders": 37
+  },
+  {
+    "id": 21,
+    "name": "Carol Lewis",
+    "email": "user21@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-02-27",
+    "orders": 1
+  },
+  {
+    "id": 22,
+    "name": "Ivan Rodriguez",
+    "email": "user22@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2024-05-13",
+    "orders": 43
+  },
+  {
+    "id": 23,
+    "name": "Bella Williams",
+    "email": "user23@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-07-08",
+    "orders": 22
+  },
+  {
+    "id": 24,
+    "name": "Henry Lee",
+    "email": "user24@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2023-11-10",
+    "orders": 20
+  },
+  {
+    "id": 25,
+    "name": "Aryan Taylor",
+    "email": "user25@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2025-04-02",
+    "orders": 45
+  },
+  {
+    "id": 26,
+    "name": "Iris Miller",
+    "email": "user26@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-03-15",
+    "orders": 43
+  },
+  {
+    "id": 27,
+    "name": "Leo Robinson",
+    "email": "user27@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2024-10-14",
+    "orders": 20
+  },
+  {
+    "id": 28,
+    "name": "Alice Moore",
+    "email": "user28@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-07-30",
+    "orders": 14
+  },
+  {
+    "id": 29,
+    "name": "Laura Robinson",
+    "email": "user29@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2024-07-18",
+    "orders": 21
+  },
+  {
+    "id": 30,
+    "name": "Carlos Rodriguez",
+    "email": "user30@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-10-13",
+    "orders": 33
+  },
+  {
+    "id": 31,
+    "name": "Karen Rodriguez",
+    "email": "user31@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2026-02-22",
+    "orders": 19
+  },
+  {
+    "id": 32,
+    "name": "Nina Taylor",
+    "email": "user32@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2026-02-13",
+    "orders": 16
+  },
+  {
+    "id": 33,
+    "name": "Olivia Hall",
+    "email": "user33@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2025-10-28",
+    "orders": 10
+  },
+  {
+    "id": 34,
+    "name": "Paul Harris",
+    "email": "user34@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-09-01",
+    "orders": 5
+  },
+  {
+    "id": 35,
+    "name": "Kevin Miller",
+    "email": "user35@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2024-05-14",
+    "orders": 45
+  },
+  {
+    "id": 36,
+    "name": "Zoe Davis",
+    "email": "user36@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-12-19",
+    "orders": 42
+  },
+  {
+    "id": 37,
+    "name": "Grace Walker",
+    "email": "user37@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2025-03-10",
+    "orders": 15
+  },
+  {
+    "id": 38,
+    "name": "Hannah White",
+    "email": "user38@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2026-03-29",
+    "orders": 36
+  },
+  {
+    "id": 39,
+    "name": "Henry White",
+    "email": "user39@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2026-01-03",
+    "orders": 30
+  },
+  {
+    "id": 40,
+    "name": "Julia Robinson",
+    "email": "user40@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2025-06-29",
+    "orders": 29
+  },
+  {
+    "id": 41,
+    "name": "George Jackson",
+    "email": "user41@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2024-01-20",
+    "orders": 36
+  },
+  {
+    "id": 42,
+    "name": "Karen Lee",
+    "email": "user42@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2023-12-19",
+    "orders": 31
+  },
+  {
+    "id": 43,
+    "name": "Paul Allen",
+    "email": "user43@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2024-08-05",
+    "orders": 18
+  },
+  {
+    "id": 44,
+    "name": "Hannah Harris",
+    "email": "user44@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2024-08-16",
+    "orders": 16
+  },
+  {
+    "id": 45,
+    "name": "Emma Lewis",
+    "email": "user45@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-07-31",
+    "orders": 16
+  },
+  {
+    "id": 46,
+    "name": "Uma Thompson",
+    "email": "user46@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2026-02-26",
+    "orders": 9
+  },
+  {
+    "id": 47,
+    "name": "Yara Lewis",
+    "email": "user47@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-12-14",
+    "orders": 14
+  },
+  {
+    "id": 48,
+    "name": "Aryan Taylor",
+    "email": "user48@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-11-10",
+    "orders": 30
+  },
+  {
+    "id": 49,
+    "name": "Noah Allen",
+    "email": "user49@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-03-15",
+    "orders": 25
+  },
+  {
+    "id": 50,
+    "name": "Laura Lewis",
+    "email": "user50@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2026-04-29",
+    "orders": 37
+  },
+  {
+    "id": 51,
+    "name": "Alice Anderson",
+    "email": "user51@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-07-18",
+    "orders": 25
+  },
+  {
+    "id": 52,
+    "name": "Aryan Thompson",
+    "email": "user52@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2024-04-14",
+    "orders": 35
+  },
+  {
+    "id": 53,
+    "name": "Olivia Harris",
+    "email": "user53@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2025-10-07",
+    "orders": 18
+  },
+  {
+    "id": 54,
+    "name": "Bob Thomas",
+    "email": "user54@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-06-09",
+    "orders": 43
+  },
+  {
+    "id": 55,
+    "name": "Zoe Lee",
+    "email": "user55@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2025-12-01",
+    "orders": 30
+  },
+  {
+    "id": 56,
+    "name": "Nina Thompson",
+    "email": "user56@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2026-04-22",
+    "orders": 26
+  },
+  {
+    "id": 57,
+    "name": "Bob Williams",
+    "email": "user57@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2024-07-30",
+    "orders": 28
+  },
+  {
+    "id": 58,
+    "name": "Diana Garcia",
+    "email": "user58@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2026-03-29",
+    "orders": 17
+  },
+  {
+    "id": 59,
+    "name": "Noah White",
+    "email": "user59@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-06-19",
+    "orders": 22
+  },
+  {
+    "id": 60,
+    "name": "Yara Wilson",
+    "email": "user60@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2024-04-09",
+    "orders": 27
+  },
+  {
+    "id": 61,
+    "name": "Frank Harris",
+    "email": "user61@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2026-04-30",
+    "orders": 35
+  },
+  {
+    "id": 62,
+    "name": "Wendy Davis",
+    "email": "user62@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-07-23",
+    "orders": 5
+  },
+  {
+    "id": 63,
+    "name": "Carol Walker",
+    "email": "user63@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2026-04-18",
+    "orders": 16
+  },
+  {
+    "id": 64,
+    "name": "Bob Robinson",
+    "email": "user64@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-12-14",
+    "orders": 16
+  },
+  {
+    "id": 65,
+    "name": "Henry Martinez",
+    "email": "user65@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2023-09-22",
+    "orders": 14
+  },
+  {
+    "id": 66,
+    "name": "Quinn Walker",
+    "email": "user66@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-05-07",
+    "orders": 11
+  },
+  {
+    "id": 67,
+    "name": "Henry Walker",
+    "email": "user67@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2024-02-01",
+    "orders": 11
+  },
+  {
+    "id": 68,
+    "name": "Grace Martinez",
+    "email": "user68@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2026-04-23",
+    "orders": 20
+  },
+  {
+    "id": 69,
+    "name": "Yara Thomas",
+    "email": "user69@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2023-09-28",
+    "orders": 13
+  },
+  {
+    "id": 70,
+    "name": "Paul Brown",
+    "email": "user70@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-06-05",
+    "orders": 20
+  },
+  {
+    "id": 71,
+    "name": "Mike Hall",
+    "email": "user71@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2026-01-16",
+    "orders": 37
+  },
+  {
+    "id": 72,
+    "name": "Wendy Thompson",
+    "email": "user72@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2025-03-07",
+    "orders": 43
+  },
+  {
+    "id": 73,
+    "name": "George Clark",
+    "email": "user73@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-06-04",
+    "orders": 1
+  },
+  {
+    "id": 74,
+    "name": "Fiona Brown",
+    "email": "user74@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2025-03-02",
+    "orders": 24
+  },
+  {
+    "id": 75,
+    "name": "Diana Lewis",
+    "email": "user75@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2025-12-14",
+    "orders": 28
+  },
+  {
+    "id": 76,
+    "name": "Hannah Clark",
+    "email": "user76@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-08-16",
+    "orders": 40
+  },
+  {
+    "id": 77,
+    "name": "Ivan Walker",
+    "email": "user77@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2025-01-09",
+    "orders": 30
+  },
+  {
+    "id": 78,
+    "name": "Laura Wilson",
+    "email": "user78@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-06-23",
+    "orders": 16
+  },
+  {
+    "id": 79,
+    "name": "Frank Wilson",
+    "email": "user79@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2023-11-29",
+    "orders": 29
+  },
+  {
+    "id": 80,
+    "name": "Diana Martinez",
+    "email": "user80@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-09-02",
+    "orders": 43
+  },
+  {
+    "id": 81,
+    "name": "Bob Harris",
+    "email": "user81@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2023-12-30",
+    "orders": 21
+  },
+  {
+    "id": 82,
+    "name": "Noah Anderson",
+    "email": "user82@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-02-23",
+    "orders": 17
+  },
+  {
+    "id": 83,
+    "name": "Mike Lewis",
+    "email": "user83@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2023-11-30",
+    "orders": 18
+  },
+  {
+    "id": 84,
+    "name": "Hannah Miller",
+    "email": "user84@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2026-02-21",
+    "orders": 16
+  },
+  {
+    "id": 85,
+    "name": "Fiona Thompson",
+    "email": "user85@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2024-04-03",
+    "orders": 16
+  },
+  {
+    "id": 86,
+    "name": "Fiona White",
+    "email": "user86@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2024-02-28",
+    "orders": 2
+  },
+  {
+    "id": 87,
+    "name": "Olivia Thomas",
+    "email": "user87@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-06-10",
+    "orders": 16
+  },
+  {
+    "id": 88,
+    "name": "Laura Anderson",
+    "email": "user88@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-01-20",
+    "orders": 36
+  },
+  {
+    "id": 89,
+    "name": "Bella Lee",
+    "email": "user89@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2024-11-02",
+    "orders": 22
+  },
+  {
+    "id": 90,
+    "name": "Diana Wilson",
+    "email": "user90@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-07-10",
+    "orders": 17
+  },
+  {
+    "id": 91,
+    "name": "Mia Taylor",
+    "email": "user91@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2026-01-17",
+    "orders": 35
+  },
+  {
+    "id": 92,
+    "name": "Leo Miller",
+    "email": "user92@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2025-10-10",
+    "orders": 31
+  },
+  {
+    "id": 93,
+    "name": "Laura Walker",
+    "email": "user93@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-11-28",
+    "orders": 39
+  },
+  {
+    "id": 94,
+    "name": "Grace Allen",
+    "email": "user94@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-11-02",
+    "orders": 19
+  },
+  {
+    "id": 95,
+    "name": "Leo Moore",
+    "email": "user95@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2026-05-05",
+    "orders": 35
+  },
+  {
+    "id": 96,
+    "name": "Carol Johnson",
+    "email": "user96@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-10-30",
+    "orders": 19
+  },
+  {
+    "id": 97,
+    "name": "Iris Clark",
+    "email": "user97@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2023-12-12",
+    "orders": 32
+  },
+  {
+    "id": 98,
+    "name": "Alice Martinez",
+    "email": "user98@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-08-01",
+    "orders": 31
+  },
+  {
+    "id": 99,
+    "name": "Victor Garcia",
+    "email": "user99@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2026-03-28",
+    "orders": 17
+  },
+  {
+    "id": 100,
+    "name": "Ethan Brown",
+    "email": "user100@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2024-01-29",
+    "orders": 5
+  },
+  {
+    "id": 101,
+    "name": "Emma Martinez",
+    "email": "user101@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2024-08-13",
+    "orders": 44
+  },
+  {
+    "id": 102,
+    "name": "Jack Hall",
+    "email": "user102@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-10-20",
+    "orders": 20
+  },
+  {
+    "id": 103,
+    "name": "Paul Brown",
+    "email": "user103@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-10-25",
+    "orders": 27
+  },
+  {
+    "id": 104,
+    "name": "Nina Davis",
+    "email": "user104@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2024-03-16",
+    "orders": 34
+  },
+  {
+    "id": 105,
+    "name": "Carlos Moore",
+    "email": "user105@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2023-12-21",
+    "orders": 38
+  },
+  {
+    "id": 106,
+    "name": "Tara Martinez",
+    "email": "user106@example.com",
+    "persona": "casual_gamer",
+    "preferred_categories": [
+      "Gaming",
+      "Electronics"
+    ],
+    "joined": "2024-08-22",
+    "orders": 4
+  },
+  {
+    "id": 107,
+    "name": "Grace Walker",
+    "email": "user107@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2025-10-19",
+    "orders": 41
+  },
+  {
+    "id": 108,
+    "name": "Frank Garcia",
+    "email": "user108@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-09-16",
+    "orders": 12
+  },
+  {
+    "id": 109,
+    "name": "Karen Smith",
+    "email": "user109@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2025-03-27",
+    "orders": 29
+  },
+  {
+    "id": 110,
+    "name": "Ethan Moore",
+    "email": "user110@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2026-04-16",
+    "orders": 15
+  },
+  {
+    "id": 111,
+    "name": "Sam Lewis",
+    "email": "user111@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2023-12-21",
+    "orders": 30
+  },
+  {
+    "id": 112,
+    "name": "Olivia Wilson",
+    "email": "user112@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-03-04",
+    "orders": 41
+  },
+  {
+    "id": 113,
+    "name": "Mia Jackson",
+    "email": "user113@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2026-01-22",
+    "orders": 35
+  },
+  {
+    "id": 114,
+    "name": "Jack Wilson",
+    "email": "user114@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-01-24",
+    "orders": 10
+  },
+  {
+    "id": 115,
+    "name": "Karen Hall",
+    "email": "user115@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-07-09",
+    "orders": 39
+  },
+  {
+    "id": 116,
+    "name": "Kevin Moore",
+    "email": "user116@example.com",
+    "persona": "home_maker",
+    "preferred_categories": [
+      "Home & Kitchen",
+      "Beauty & Health"
+    ],
+    "joined": "2025-02-24",
+    "orders": 8
+  },
+  {
+    "id": 117,
+    "name": "Tara Lewis",
+    "email": "user117@example.com",
+    "persona": "bookworm",
+    "preferred_categories": [
+      "Books",
+      "Electronics"
+    ],
+    "joined": "2025-04-02",
+    "orders": 18
+  },
+  {
+    "id": 118,
+    "name": "Fiona White",
+    "email": "user118@example.com",
+    "persona": "fitness_buff",
+    "preferred_categories": [
+      "Sports & Fitness",
+      "Beauty & Health"
+    ],
+    "joined": "2026-02-26",
+    "orders": 39
+  },
+  {
+    "id": 119,
+    "name": "Bella Lee",
+    "email": "user119@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2025-06-23",
+    "orders": 39
+  },
+  {
+    "id": 120,
+    "name": "Frank Davis",
+    "email": "user120@example.com",
+    "persona": "tech_enthusiast",
+    "preferred_categories": [
+      "Electronics",
+      "Gaming"
+    ],
+    "joined": "2024-06-28",
+    "orders": 37
+  }
+]

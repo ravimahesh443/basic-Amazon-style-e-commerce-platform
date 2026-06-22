@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartReco AI — Intelligent E-Commerce</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/main.css">
+</head>
+<body>
+
+<!-- ── Navbar ──────────────────────────────────────────────────────────────── -->
+<header class="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <span class="logo-icon">⚡</span>
+      <span class="logo-text">SmartReco<span class="logo-ai"> AI</span></span>
+    </div>
+
+    <div class="nav-search-wrap">
+      <div class="search-box">
+        <select class="search-cat" id="searchCatFilter">
+          <option value="">All</option>
+        </select>
+        <input type="text" class="search-input" id="searchInput" placeholder="Search products, brands…">
+        <button class="search-btn" id="searchBtn">🔍</button>
+      </div>
+    </div>
+
+    <div class="nav-actions">
+      <div class="user-picker-wrap">
+        <button class="nav-btn" id="userBtn">
+          <span class="nav-btn-icon">👤</span>
+          <span class="nav-btn-label" id="navUserName">Guest</span>
+        </button>
+      </div>
+      <button class="nav-btn cart-btn" id="cartBtn">
+        <span class="nav-btn-icon">🛒</span>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Category bar -->
+  <div class="cat-bar">
+    <div class="cat-inner" id="catBar">
+      <button class="cat-pill active" data-cat="">🏠 All</button>
+    </div>
+  </div>
+</header>
+
+<!-- ── Hero Banner ─────────────────────────────────────────────────────────── -->
+<section class="hero" id="heroSection">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Powered by Machine Learning</div>
+      <h1 class="hero-title">Discover what<br><span class="hero-accent">you'll love next</span></h1>
+      <p class="hero-sub">SVD collaborative filtering + TF-IDF content matching surfaces products tailored to you — not just what's trending.</p>
+      <div class="hero-cta-row">
+        <button class="btn-primary" id="heroShopBtn">Shop for me</button>
+        <button class="btn-ghost" id="heroExploreBtn">Explore Trending →</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hcard hcard-1">💻 <span>ProBook Ultra</span></div>
+        <div class="hcard hcard-2">🎧 <span>SoundWave Pro</span></div>
+        <div class="hcard hcard-3">📚 <span>Clean Code</span></div>
+        <div class="hcard hcard-4">🏋️ <span>IronFlex Set</span></div>
+      </div>
+      <div class="hero-badge">
+        <span class="hero-badge-num" id="heroStats">55</span>
+        <span class="hero-badge-lbl">Products<br>ML-Ranked</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ML Info Strip ───────────────────────────────────────────────────────── -->
+<section class="ml-strip">
+  <div class="ml-strip-inner">
+    <div class="ml-pill">
+      <span class="ml-icon">🧠</span>
+      <div>
+        <div class="ml-label">SVD Matrix Factorization</div>
+        <div class="ml-sub">Collaborative Filtering</div>
+      </div>
+    </div>
+    <div class="ml-pill">
+      <span class="ml-icon">📐</span>
+      <div>
+        <div class="ml-label">TF-IDF + Cosine Similarity</div>
+        <div class="ml-sub">Content-Based Filtering</div>
+      </div>
+    </div>
+    <div class="ml-pill">
+      <span class="ml-icon">⚡</span>
+      <div>
+        <div class="ml-label">Weighted Hybrid Model</div>
+        <div class="ml-sub">60% CF + 40% CBF</div>
+      </div>
+    </div>
+    <div class="ml-pill">
+      <span class="ml-icon">📊</span>
+      <div>
+        <div class="ml-label" id="mlStatInteractions">—</div>
+        <div class="ml-sub">Training Interactions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Main Content ────────────────────────────────────────────────────────── -->
+<main class="main-content" id="mainContent">
+
+  <!-- Search Results Panel -->
+  <section class="section hidden" id="searchSection">
+    <div class="section-header">
+      <h2 class="section-title">Search Results <span class="section-tag" id="searchQuery"></span></h2>
+    </div>
+    <div class="product-grid" id="searchGrid"></div>
+  </section>
+
+  <!-- Personalised Picks (visible when user selected) -->
+  <section class="section hidden" id="personalSection">
+    <div class="section-header">
+      <h2 class="section-title">🎯 Picked for <span id="pickedForName">You</span></h2>
+      <div class="rec-mode-tabs">
+        <button class="rtab active" data-mode="hybrid">Hybrid</button>
+        <button class="rtab" data-mode="collaborative">Collaborative</button>
+        <button class="rtab" data-mode="content">Content-Based</button>
+      </div>
+    </div>
+    <div class="product-grid" id="personalGrid"></div>
+  </section>
+
+  <!-- Trending -->
+  <section class="section" id="trendingSection">
+    <div class="section-header">
+      <h2 class="section-title">🔥 Trending Now</h2>
+      <span class="section-sub">Ranked by popularity score</span>
+    </div>
+    <div class="product-grid" id="trendingGrid"></div>
+  </section>
+
+  <!-- Category spotlight -->
+  <section class="section" id="categorySection">
+    <div class="section-header">
+      <h2 class="section-title" id="catSectionTitle">📦 Category</h2>
+    </div>
+    <div class="product-grid" id="categoryGrid"></div>
+  </section>
+</main>
+
+<!-- ── Product Detail Modal ────────────────────────────────────────────────── -->
+<div class="modal-overlay hidden" id="modalOverlay">
+  <div class="modal" id="productModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-body" id="modalBody">
+      <!-- Filled dynamically -->
+    </div>
+  </div>
+</div>
+
+<!-- ── User Picker Modal ───────────────────────────────────────────────────── -->
+<div class="modal-overlay hidden" id="userModalOverlay">
+  <div class="modal modal-sm" id="userModal">
+    <button class="modal-close" id="userModalClose">✕</button>
+    <h3 class="modal-heading">Switch User Persona</h3>
+    <p class="modal-sub">Select a user to get personalised ML recommendations.</p>
+    <div class="user-list" id="userList"></div>
+  </div>
+</div>
+
+<!-- ── Cart Drawer ─────────────────────────────────────────────────────────── -->
+<div class="drawer-overlay hidden" id="drawerOverlay">
+  <div class="drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button class="modal-close" id="drawerClose">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems">
+      <div class="empty-state">Your cart is empty</div>
+    </div>
+    <div class="drawer-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">Total: <strong id="cartTotal">$0.00</strong></div>
+      <button class="btn-primary full-width" onclick="alert('Checkout coming soon!')">Proceed to Checkout</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── Toast ───────────────────────────────────────────────────────────────── -->
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script src="/static/js/app.js"></script>
+</body>
+</html>
